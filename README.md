@@ -298,8 +298,7 @@ Lotus/
 
 ## 🎵 About the music
 
-The page plays *Shape of You*, embedded inside `index.html`. It belongs to its respective rights holders and is not covered by this project. If you fork or publish this, please use audio you have permission to share.
-
+The page plays a file named `ShapeOfYou.mp3`. *Shape of You* belongs to its respective rights holders and is not covered by this project. If you fork or publish this, please use audio you have permission to share.
 ---
 
 ## 💌 Leave a pressed flower
